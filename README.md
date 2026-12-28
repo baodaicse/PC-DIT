@@ -11,8 +11,8 @@ Vietnamese version: [README.vi.md](README.vi.md).
 > the author. Each release is checked with automated tests and booted in a virtual machine (QEMU) with Secure Boot;
 > earlier versions also ran on real PCs. Read the limits below before you rely on it.
 
-This repository holds only this page. The downloads are under **[Releases](../../releases)**. DIT-01's source code is
-not published.
+This repository holds only text pages: this README, a short introduction ([INTRO.md](INTRO.md)) and their Vietnamese
+versions. The downloads are under **[Releases](../../releases)**. DIT-01's source code is not published.
 
 ## Download
 

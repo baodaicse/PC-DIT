@@ -11,8 +11,8 @@ Bản tiếng Anh: [README.md](README.md).
 > Mỗi bản phát hành được kiểm bằng test tự động và boot thử trong máy ảo (QEMU) có Secure Boot; các bản trước đã chạy
 > trên máy thật. Đọc phần giới hạn bên dưới trước khi dựa vào kết quả.
 
-Repo này chỉ có trang này. File tải về nằm ở mục **[Releases](../../releases)**. Mã nguồn của DIT-01 không được công
-bố.
+Repo này chỉ có các trang chữ: README này, bài giới thiệu ngắn ([INTRO.vi.md](INTRO.vi.md)) và bản tiếng Anh của chúng.
+File tải về nằm ở mục **[Releases](../../releases)**. Mã nguồn của DIT-01 không được công bố.
 
 ## Tải về
 
