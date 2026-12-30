@@ -24,6 +24,6 @@ Quick start:
 
 The full guide is in the README (English and Vietnamese) that comes with the download.
 
-Download (v1.2.071, the first public release): https://github.com/baodaicse/PC-DIT/releases
+Download (v1.2.074, the latest release): https://github.com/baodaicse/PC-DIT/releases
 
-This is the first release and still a work in progress. No warranty. Feedback is welcome in the comments.
+This is an early release and still a work in progress. No warranty. Feedback is welcome in the comments.

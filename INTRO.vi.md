@@ -24,6 +24,6 @@ Cách dùng nhanh:
 
 Hướng dẫn đầy đủ có trong file README (tiếng Việt và tiếng Anh) đi kèm bản tải về.
 
-Tải về (v1.2.071, bản phát hành đầu tiên): https://github.com/baodaicse/PC-DIT/releases
+Tải về (v1.2.074, bản phát hành mới nhất): https://github.com/baodaicse/PC-DIT/releases
 
-Đây là bản đầu tiên, vẫn đang được hoàn thiện, không bảo hành. Mọi người dùng thử có góp ý gì cứ để lại bình luận.
+Đây là bản còn sớm, vẫn đang được hoàn thiện, không bảo hành. Mọi người dùng thử có góp ý gì cứ để lại bình luận.
